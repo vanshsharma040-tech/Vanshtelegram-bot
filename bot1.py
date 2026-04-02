@@ -4,7 +4,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 tasks = []
 
-TOKEN = os.getenv("8235992110:AAF09afU_ExP3lW0ZaIQhSukfGTZEqiR6Ho")
+TOKEN = os.getenv("TOKEN")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Hello Vansh! Your PA bot is ready.")
